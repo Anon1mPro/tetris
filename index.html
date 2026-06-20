@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Tetris</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>TETRIS</h1>
+    <div class="game">
+      <canvas id="board" width="240" height="400"></canvas>
+      <div class="panel">
+        <div class="box">
+          <h3>Keyingisi</h3>
+          <canvas id="next" width="80" height="80"></canvas>
+        </div>
+        <div class="box">
+          <h3>Ball</h3>
+          <p id="score">0</p>
+        </div>
+        <div class="box">
+          <h3>Daraja</h3>
+          <p id="level">1</p>
+        </div>
+        <button id="startBtn">Boshlash</button>
+        <p class="hint">← → harakat<br>↑ aylantirish<br>↓ tez tushirish<br>Space tashlash</p>
+      </div>
+    </div>
+    <div id="gameover" class="hidden">
+      <p>O'YIN TUGADI</p>
+      <button id="restartBtn">Qayta boshlash</button>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>

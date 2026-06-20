@@ -1,0 +1,77 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  font-family: 'Trebuchet MS', sans-serif;
+  color: #eee;
+}
+.wrap { text-align: center; position: relative; }
+h1 {
+  letter-spacing: 8px;
+  color: #00e5ff;
+  text-shadow: 0 0 10px #00e5ff88;
+  margin-bottom: 10px;
+}
+.game {
+  display: flex;
+  gap: 20px;
+  background: #0f0f1a;
+  padding: 15px;
+  border-radius: 12px;
+  border: 2px solid #2c2c44;
+  box-shadow: 0 0 30px #00000080;
+}
+canvas#board {
+  background: #000;
+  border: 2px solid #333;
+  border-radius: 4px;
+}
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 120px;
+}
+.box {
+  background: #1c1c2e;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 8px;
+}
+.box h3 { margin: 0 0 6px; font-size: 12px; color: #888; }
+.box p { margin: 0; font-size: 20px; color: #00e5ff; font-weight: bold; }
+canvas#next { background: #000; border-radius: 4px; }
+button {
+  background: #00e5ff;
+  color: #0f0f1a;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+button:hover { background: #66f2ff; }
+.hint { font-size: 11px; color: #777; line-height: 1.6; text-align: left; }
+#gameover {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: #000000cc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  gap: 15px;
+}
+#gameover p {
+  font-size: 24px;
+  color: #ff3366;
+  text-shadow: 0 0 10px #ff336688;
+}
+.hidden { display: none; }
